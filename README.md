@@ -76,79 +76,79 @@ The Internal Developer Portal (IDP) and Internal Service Catalog market is value
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Gitea (`go-gitea/gitea`)](https://github.com/go-gitea/gitea)** [![GitHub stars](https://img.shields.io/github/stars/go-gitea/gitea?style=social&color=white)](https://github.com/go-gitea/gitea/stargazers)  
+- **[Gitea (`go-gitea/gitea`)](https://github.com/go-gitea/gitea)** [![GitHub_Stars](https://img.shields.io/github/stars/go-gitea/gitea?style=social&color=white)](https://github.com/go-gitea/gitea/stargazers)  
   Self-hosted Git repositories and Actions runners backing internal Backstage software templates and TechDocs.
 
-- **[Backstage (`backstage/backstage`)](https://github.com/backstage/backstage)** [![GitHub stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
+- **[Backstage (`backstage/backstage`)](https://github.com/backstage/backstage)** [![GitHub_Stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
   CNCF incubating Apache-2.0 open-source framework created by Spotify for building Internal Developer Portals with a YAML-driven Software Catalog, TechDocs, and Software Templates.
 
-- **[Cookiecutter (`cookiecutter/cookiecutter`)](https://github.com/cookiecutter/cookiecutter)** [![GitHub stars](https://img.shields.io/github/stars/cookiecutter/cookiecutter?style=social&color=white)](https://github.com/cookiecutter/cookiecutter/stargazers)  
+- **[Cookiecutter (`cookiecutter/cookiecutter`)](https://github.com/cookiecutter/cookiecutter)** [![GitHub_Stars](https://img.shields.io/github/stars/cookiecutter/cookiecutter?style=social&color=white)](https://github.com/cookiecutter/cookiecutter/stargazers)  
   BSD-3-Clause industry-standard cross-platform project templating CLI enabling platform teams to scaffold standardized microservices, CI pipelines, and `catalog-info.yaml` descriptors.
 
-- **[Argo CD (`argoproj/argo-cd`)](https://github.com/argoproj/argo-cd)** [![GitHub stars](https://img.shields.io/github/stars/argoproj/argo-cd?style=social&color=white)](https://github.com/argoproj/argo-cd/stargazers)  
+- **[Argo CD (`argoproj/argo-cd`)](https://github.com/argoproj/argo-cd)** [![GitHub_Stars](https://img.shields.io/github/stars/argoproj/argo-cd?style=social&color=white)](https://github.com/argoproj/argo-cd/stargazers)  
   Declarative GitOps continuous delivery tool for Kubernetes, frequently paired with developer portals for self-service application catalogs and deployment workflows.
 
-- **[NetBox (`netbox-community/netbox`)](https://github.com/netbox-community/netbox)** [![GitHub stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
+- **[NetBox (`netbox-community/netbox`)](https://github.com/netbox-community/netbox)** [![GitHub_Stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
   Apache-2.0 infrastructure resource modeling (IRM) source of truth tracking physical/virtual servers, IP networks, and underlying infrastructure dependencies for software catalogs.
 
-- **[Crossplane (`crossplane/crossplane`)](https://github.com/crossplane/crossplane)** [![GitHub stars](https://img.shields.io/github/stars/crossplane/crossplane?style=social&color=white)](https://github.com/crossplane/crossplane/stargazers)  
+- **[Crossplane (`crossplane/crossplane`)](https://github.com/crossplane/crossplane)** [![GitHub_Stars](https://img.shields.io/github/stars/crossplane/crossplane?style=social&color=white)](https://github.com/crossplane/crossplane/stargazers)  
   CNCF graduated open-source control plane enabling platform teams to build self-service infrastructure APIs and Golden Path compositions on Kubernetes.
 
-- **[Coder (`coder/coder`)](https://github.com/coder/coder)** [![GitHub stars](https://img.shields.io/github/stars/coder/coder?style=social&color=white)](https://github.com/coder/coder/stargazers)  
+- **[Coder (`coder/coder`)](https://github.com/coder/coder)** [![GitHub_Stars](https://img.shields.io/github/stars/coder/coder?style=social&color=white)](https://github.com/coder/coder/stargazers)  
   Open-source cloud development environment (CDE) platform providing self-service, Terraform-defined workspaces that integrate into internal developer portals.
 
-- **[Steampipe (`turbot/steampipe`)](https://github.com/turbot/steampipe)** [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
+- **[Steampipe (`turbot/steampipe`)](https://github.com/turbot/steampipe)** [![GitHub_Stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
   Zero-ETL SQL engine for querying live cloud, GitHub, and Kubernetes service metadata to power custom production-readiness scorecards.
 
-- **[KubeVela (`kubevela/kubevela`)](https://github.com/kubevela/kubevela)** [![GitHub stars](https://img.shields.io/github/stars/kubevela/kubevela?style=social&color=white)](https://github.com/kubevela/kubevela/stargazers)  
+- **[KubeVela (`kubevela/kubevela`)](https://github.com/kubevela/kubevela)** [![GitHub_Stars](https://img.shields.io/github/stars/kubevela/kubevela?style=social&color=white)](https://github.com/kubevela/kubevela/stargazers)  
   CNCF incubating Open Application Model (OAM) platform engine offering a self-service application catalog, trait composition, and multi-cluster delivery workflows.
 
-- **[Pixie (`pixie-io/pixie`)](https://github.com/pixie-io/pixie)** [![GitHub stars](https://img.shields.io/github/stars/pixie-io/pixie?style=social&color=white)](https://github.com/pixie-io/pixie/stargazers)  
+- **[Pixie (`pixie-io/pixie`)](https://github.com/pixie-io/pixie)** [![GitHub_Stars](https://img.shields.io/github/stars/pixie-io/pixie?style=social&color=white)](https://github.com/pixie-io/pixie/stargazers)  
   CNCF incubating eBPF-powered Kubernetes observability tool automatically generating real-time service maps, HTTP/gRPC latency metrics, and database dependency catalogs without code changes.
 
-- **[OpenTelemetry Collector Contrib (`open-telemetry/opentelemetry-collector-contrib`)](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
+- **[OpenTelemetry Collector Contrib (`open-telemetry/opentelemetry-collector-contrib`)](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
   Apache-2.0 telemetry pipeline automatically deriving real-time service-to-service call graphs and RED metrics from distributed traces.
 
-- **[Kiali (`kiali/kiali`)](https://github.com/kiali/kiali)** [![GitHub stars](https://img.shields.io/github/stars/kiali/kiali?style=social&color=white)](https://github.com/kiali/kiali/stargazers)  
+- **[Kiali (`kiali/kiali`)](https://github.com/kiali/kiali)** [![GitHub_Stars](https://img.shields.io/github/stars/kiali/kiali?style=social&color=white)](https://github.com/kiali/kiali/stargazers)  
   Apache-2.0 observability console and live service topology catalog for Istio service meshes visualizing microservice traffic graphs, health, and configuration validation.
 
-- **[Apache DevLake (`apache/incubator-devlake`)](https://github.com/apache/incubator-devlake)** [![GitHub stars](https://img.shields.io/github/stars/apache/incubator-devlake?style=social&color=white)](https://github.com/apache/incubator-devlake/stargazers)  
+- **[Apache DevLake (`apache/incubator-devlake`)](https://github.com/apache/incubator-devlake)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/incubator-devlake?style=social&color=white)](https://github.com/apache/incubator-devlake/stargazers)  
   Apache-2.0 open-source engineering data platform ingesting GitHub, GitLab, Jira, Jenkins, and PagerDuty data to compute DORA metrics and service reliability scorecards.
 
-- **[Scalar (`scalar/scalar`)](https://github.com/scalar/scalar)** [![GitHub stars](https://img.shields.io/github/stars/scalar/scalar?style=social&color=white)](https://github.com/scalar/scalar/stargazers)  
+- **[Scalar (`scalar/scalar`)](https://github.com/scalar/scalar)** [![GitHub_Stars](https://img.shields.io/github/stars/scalar/scalar?style=social&color=white)](https://github.com/scalar/scalar/stargazers)  
   MIT-licensed modern open-source OpenAPI documentation and interactive API catalog portal unifying REST endpoints across internal microservices.
 
-- **[Cartography (`cartography-cncf/cartography`)](https://github.com/cartography-cncf/cartography)** [![GitHub stars](https://img.shields.io/github/stars/cartography-cncf/cartography?style=social&color=white)](https://github.com/cartography-cncf/cartography/stargazers)  
+- **[Cartography (`cartography-cncf/cartography`)](https://github.com/cartography-cncf/cartography)** [![GitHub_Stars](https://img.shields.io/github/stars/cartography-cncf/cartography?style=social&color=white)](https://github.com/cartography-cncf/cartography/stargazers)  
   CNCF sandbox Apache-2.0 asset and service graph engine consolidating cloud infrastructure, repositories, IAM roles, and dependencies into Neo4j for ownership and risk mapping.
 
-- **[Copier (`copier-org/copier`)](https://github.com/copier-org/copier)** [![GitHub stars](https://img.shields.io/github/stars/copier-org/copier?style=social&color=white)](https://github.com/copier-org/copier/stargazers)  
+- **[Copier (`copier-org/copier`)](https://github.com/copier-org/copier)** [![GitHub_Stars](https://img.shields.io/github/stars/copier-org/copier?style=social&color=white)](https://github.com/copier-org/copier/stargazers)  
   MIT-licensed Python library and CLI for rendering and continuously updating Golden Path project templates—widely paired with service catalogs for automated repo scaffolding.
 
-- **[Keptn (`keptn/keptn`)](https://github.com/keptn/keptn)** [![GitHub stars](https://img.shields.io/github/stars/keptn/keptn?style=social&color=white)](https://github.com/keptn/keptn/stargazers)  
+- **[Keptn (`keptn/keptn`)](https://github.com/keptn/keptn)** [![GitHub_Stars](https://img.shields.io/github/stars/keptn/keptn?style=social&color=white)](https://github.com/keptn/keptn/stargazers)  
   CNCF incubating cloud-native application lifecycle orchestration tool providing SLO-driven quality gates, DORA metrics, and deployment observability.
 
-- **[Microcks (`microcks/microcks`)](https://github.com/microcks/microcks)** [![GitHub stars](https://img.shields.io/github/stars/microcks/microcks?style=social&color=white)](https://github.com/microcks/microcks/stargazers)  
+- **[Microcks (`microcks/microcks`)](https://github.com/microcks/microcks)** [![GitHub_Stars](https://img.shields.io/github/stars/microcks/microcks?style=social&color=white)](https://github.com/microcks/microcks/stargazers)  
   CNCF sandbox open-source API mocking and contract-testing platform turning OpenAPI, AsyncAPI, GraphQL, and gRPC specs into a searchable, testable service catalog.
 
-- **[AsyncAPI Studio (`asyncapi/studio`)](https://github.com/asyncapi/studio)** [![GitHub stars](https://img.shields.io/github/stars/asyncapi/studio?style=social&color=white)](https://github.com/asyncapi/studio/stargazers)  
+- **[AsyncAPI Studio (`asyncapi/studio`)](https://github.com/asyncapi/studio)** [![GitHub_Stars](https://img.shields.io/github/stars/asyncapi/studio?style=social&color=white)](https://github.com/asyncapi/studio/stargazers)  
   Apache-2.0 open-source specification and catalog tooling documenting event-driven microservices, Kafka topics, and message schemas alongside REST APIs.
 
-- **[Kratix (`syntasso/kratix`)](https://github.com/syntasso/kratix)** [![GitHub stars](https://img.shields.io/github/stars/syntasso/kratix?style=social&color=white)](https://github.com/syntasso/kratix/stargazers)  
+- **[Kratix (`syntasso/kratix`)](https://github.com/syntasso/kratix)** [![GitHub_Stars](https://img.shields.io/github/stars/syntasso/kratix?style=social&color=white)](https://github.com/syntasso/kratix/stargazers)  
   Apache-2.0 open-source framework for building composable Internal Developer Platforms on Kubernetes using declarative "Promises" for self-service infrastructure and services.
 
-- **[Backstage Community Plugins (`backstage/community-plugins`)](https://github.com/backstage/community-plugins)** [![GitHub stars](https://img.shields.io/github/stars/backstage/community-plugins?style=social&color=white)](https://github.com/backstage/community-plugins/stargazers)  
+- **[Backstage Community Plugins (`backstage/community-plugins`)](https://github.com/backstage/community-plugins)** [![GitHub_Stars](https://img.shields.io/github/stars/backstage/community-plugins?style=social&color=white)](https://github.com/backstage/community-plugins/stargazers)  
   Official monorepo of community-maintained plugins extending Backstage catalogs with Kubecost, SonarQube, Snyk, and Grafana.
 
-- **[Port Ocean (`port-labs/ocean`)](https://github.com/port-labs/ocean)** [![GitHub stars](https://img.shields.io/github/stars/port-labs/ocean?style=social&color=white)](https://github.com/port-labs/ocean/stargazers)  
+- **[Port Ocean (`port-labs/ocean`)](https://github.com/port-labs/ocean)** [![GitHub_Stars](https://img.shields.io/github/stars/port-labs/ocean?style=social&color=white)](https://github.com/port-labs/ocean/stargazers)  
   Apache-2.0 open-source extensible integration framework syncing real-time metadata from Kubernetes, AWS, GitHub, GitLab, Jira, and PagerDuty into software catalogs.
 
-- **[Score (`score-spec/spec`)](https://github.com/score-spec/spec)** [![GitHub stars](https://img.shields.io/github/stars/score-spec/spec?style=social&color=white)](https://github.com/score-spec/spec/stargazers)  
+- **[Score (`score-spec/spec`)](https://github.com/score-spec/spec)** [![GitHub_Stars](https://img.shields.io/github/stars/score-spec/spec?style=social&color=white)](https://github.com/score-spec/spec/stargazers)  
   Apache-2.0 developer-centric workload specification allowing teams to define service dependencies, databases, and environment contracts consistently across local Docker and Kubernetes.
 
-- **[Red Hat Developer Hub / Janus IDP (`janus-idp/backstage-showcase`)](https://github.com/janus-idp/backstage-showcase)** [![GitHub stars](https://img.shields.io/github/stars/janus-idp/backstage-showcase?style=social&color=white)](https://github.com/janus-idp/backstage-showcase/stargazers)  
+- **[Red Hat Developer Hub / Janus IDP (`janus-idp/backstage-showcase`)](https://github.com/janus-idp/backstage-showcase)** [![GitHub_Stars](https://img.shields.io/github/stars/janus-idp/backstage-showcase?style=social&color=white)](https://github.com/janus-idp/backstage-showcase/stargazers)  
   Apache-2.0 enterprise-ready open-source Backstage distribution pre-packaged with Kubernetes, Argo CD, Keycloak, Tekton, and Quay plugins out of the box.
 
-- **[Backstage Roadie Plugins (`RoadieHQ/roadie-backstage-plugins`)](https://github.com/RoadieHQ/roadie-backstage-plugins)** [![GitHub stars](https://img.shields.io/github/stars/RoadieHQ/roadie-backstage-plugins?style=social&color=white)](https://github.com/RoadieHQ/roadie-backstage-plugins/stargazers)  
+- **[Backstage Roadie Plugins (`RoadieHQ/roadie-backstage-plugins`)](https://github.com/RoadieHQ/roadie-backstage-plugins)** [![GitHub_Stars](https://img.shields.io/github/stars/RoadieHQ/roadie-backstage-plugins?style=social&color=white)](https://github.com/RoadieHQ/roadie-backstage-plugins/stargazers)  
   Open-source Backstage integrations covering AWS, GitHub Insights, Jira, PagerDuty, Argo CD, and Datadog.
 
 
@@ -173,3 +173,12 @@ The Internal Developer Portal (IDP) and Internal Service Catalog market is value
 Thank you for checking out **Awesome-Internal-Service-Catalog**! If you find this list helpful, please consider giving it a ⭐ **star**, **forking** it, and **sharing** it with your team or community.
 
 If you'd like to support the maintenance of this project, you can buy me a coffee via the [Sponsor Dashboard](https://github.com/sponsoss/ishandutta2007). ☕
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Internal-Service-Catalog&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Internal-Service-Catalog_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Internal-Service-Catalog_growth.svg">
+  </picture>
+</a>
